@@ -1,0 +1,15 @@
+{
+  "space": {
+    "padding": {
+      "medium": {
+        "$value": "{base.size.m}"
+      },
+      "large": {
+        "$value": "{base.size.l}"
+      },
+      "huge": {
+        "$value": "{base.size.xl}"
+      }
+    }
+  }
+}

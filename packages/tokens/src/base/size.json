@@ -1,0 +1,36 @@
+{
+  "base": {
+    "size": {
+      "xxxs": {
+        "$value": "2px"
+      },
+      "xxs": {
+        "$value": "4px"
+      },
+      "xs": {
+        "$value": "8px"
+      },
+      "s": {
+        "$value": "12px"
+      },
+      "s1": {
+        "$value": "16px"
+      },
+      "m": {
+        "$value": "24px"
+      },
+      "m1": {
+        "$value": "32px"
+      },
+      "l": {
+        "$value": "48px"
+      },
+      "xl": {
+        "$value": "96px"
+      },
+      "xxl": {
+        "$value": "192px"
+      }
+    }
+  }
+}

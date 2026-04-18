@@ -1,0 +1,18 @@
+---
+import Layout from "../layouts/PageLayout.astro";
+import { Hero } from "../components";
+import { BackToFrontpageButton } from "../components";
+
+const pageTitle = "Siden finnes ikke";
+---
+
+<Layout title={pageTitle}>
+  <Hero
+    breadcrumbs={[{ title: "Designsystem", href: "/" }]}
+    heading={pageTitle}
+  >
+    <div>
+      <BackToFrontpageButton />
+    </div>
+  </Hero>
+</Layout>

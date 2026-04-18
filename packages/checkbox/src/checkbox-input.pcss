@@ -1,0 +1,166 @@
+.sds-checkbox {
+  --checkbox-background-color: var(--sds-color-layout-background-default);
+  --checkbox-border-color: var(--sds-color-layout-divider-strong);
+  --checkbox-size: var(--sds-typography-fontsize-700);
+
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  position: relative;
+
+  &__input {
+    appearance: none;
+    background: var(--checkbox-background-color);
+    border: var(--sds-space-border-weight-regular) solid
+      var(--checkbox-border-color);
+    border-radius: var(--sds-space-border-radius-minimal);
+    cursor: pointer;
+    flex-shrink: 0;
+    width: var(--checkbox-size);
+    height: var(--checkbox-size);
+    transition: opacity var(--sds-effect-animation-duration-medium)
+      var(--sds-effect-animation-easing-default);
+    padding: 0;
+    margin: var(--sds-space-padding-small);
+
+    &-label {
+      display: block;
+      font-size: var(--sds-typography-body-default-fontsize);
+      font-weight: var(--sds-typography-body-default-fontweight);
+      line-height: var(--sds-typography-body-default-lineheight);
+      padding: var(--sds-space-padding-small) var(--sds-space-padding-tiny);
+    }
+
+    &:focus-visible {
+      --checkbox-border-color: var(--sds-color-layout-divider-strong);
+
+      outline: var(--sds-focus-outline);
+      outline-offset: 0;
+    }
+
+    @media (pointer: fine) {
+      &:hover {
+        --checkbox-border-color: var(--sds-color-layout-divider-strong);
+      }
+    }
+
+    &:active {
+      --checkbox-border-color: var(--sds-color-layout-divider-strong);
+    }
+
+    &:disabled {
+      --checkbox-background-color: var(
+        --sds-color-interaction-neutral-subtle-default
+      );
+
+      cursor: not-allowed;
+    }
+
+    &:checked,
+    &:indeterminate {
+      --checkbox-background-color: var(
+        --sds-color-interaction-primary-strong-default
+      );
+      --checkbox-border-color: transparent;
+
+      &:focus-visible {
+        --checkbox-background-color: var(
+          --sds-color-interaction-primary-strong-highlight
+        );
+      }
+
+      @media (pointer: fine) {
+        &:hover {
+          --checkbox-background-color: var(
+            --sds-color-interaction-primary-strong-highlight
+          );
+        }
+      }
+
+      &:active {
+        --checkbox-background-color: var(
+          --sds-color-interaction-primary-strong-pressed
+        );
+      }
+    }
+  }
+
+  /* stylelint-disable-next-line no-descending-specificity */
+  &--error &__input {
+    --checkbox-border-color: var(--sds-color-interaction-danger-strong-default);
+
+    &:focus-visible {
+      --checkbox-border-color: var(
+        --sds-color-interaction-danger-strong-highlight
+      );
+    }
+
+    @media (pointer: fine) {
+      &:hover {
+        --checkbox-border-color: var(
+          --sds-color-interaction-danger-strong-highlight
+        );
+      }
+    }
+
+    &:active {
+      --checkbox-border-color: var(
+        --sds-color-interaction-danger-strong-pressed
+      );
+    }
+
+    &:checked,
+    &:indeterminate {
+      --checkbox-background-color: var(
+        --sds-color-interaction-danger-strong-default
+      );
+
+      &:focus-visible {
+        --checkbox-background-color: var(
+          --sds-color-interaction-danger-strong-highlight
+        );
+      }
+
+      @media (pointer: fine) {
+        &:hover {
+          --checkbox-background-color: var(
+            --sds-color-interaction-danger-strong-highlight
+          );
+        }
+      }
+
+      &:active {
+        --checkbox-background-color: var(
+          --sds-color-interaction-danger-strong-pressed
+        );
+      }
+    }
+  }
+
+  &__icon-wrapper {
+    display: flex;
+    font-size: var(--checkbox-size);
+    place-content: center;
+    width: var(--checkbox-size);
+    height: var(--checkbox-size);
+    position: absolute;
+    margin: var(--sds-space-padding-small);
+    pointer-events: none;
+  }
+
+  &__icon {
+    color: var(--sds-color-text-on-strong);
+    display: none;
+    padding: 2px;
+    position: absolute;
+  }
+
+  &__input:checked ~ &__icon-wrapper &__icon,
+  &__input:indeterminate ~ &__icon-wrapper &__icon {
+    display: block;
+  }
+
+  &:has(&__input:disabled) {
+    cursor: inherit;
+  }
+}

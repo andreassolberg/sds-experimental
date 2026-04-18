@@ -1,0 +1,44 @@
+.sds-logo {
+  align-items: center;
+  color: var(--sds-color-text-primary);
+  display: flex;
+  flex-direction: row;
+  gap: var(--sds-space-gap-small);
+
+  &__icon {
+    width: 1.57em;
+  }
+
+  &--primary {
+    font-size: var(--sds-typography-fontsize-1200);
+    font-weight: var(--sds-typography-fontweight-regular);
+    line-height: 1em;
+  }
+
+  &--secondary {
+    font-size: var(--sds-typography-fontsize-300);
+    font-weight: var(--sds-typography-fontweight-semibold);
+    line-height: 1em;
+
+    .sds-logo__subtitle {
+      font-weight: var(--sds-typography-fontweight-regular);
+    }
+
+    .sds-logo__icon {
+      width: 4.69em;
+    }
+  }
+
+  &--product {
+    font-size: var(--sds-typography-fontsize-800);
+    font-weight: var(--sds-typography-fontweight-regular);
+    line-height: 1em;
+    gap: var(--sds-space-gap-tiny);
+
+    .sds-logo__title {
+      font-size: var(--sds-typography-fontsize-700);
+      font-weight: var(--sds-typography-fontweight-regular);
+      line-height: var(--sds-typography-lineheight-l);
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "typography": {
+    "overline": {
+      "default": {
+        "fontsize": {
+          "$value": "{typography.fontsize.200}"
+        },
+        "fontweight": {
+          "$value": "{typography.fontweight.semibold}"
+        },
+        "lineheight": {
+          "$value": "{typography.lineheight.xs}"
+        },
+        "texttransform": {
+          "$value": "uppercase"
+        }
+      }
+    }
+  }
+}

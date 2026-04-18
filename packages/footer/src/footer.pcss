@@ -1,0 +1,29 @@
+@import url("@sikt/sds-tokens/dist/css/custom-media.css");
+
+.sds-footer {
+  background-color: var(--sds-color-brand-accent-strong);
+  min-height: 100px;
+
+  &__content {
+    color: var(--sds-color-text-primary);
+    color-scheme: only dark;
+    display: flex;
+    flex-flow: column;
+    gap: var(--sds-space-gap-large);
+    grid-template-columns: auto;
+    justify-content: space-between;
+    margin: 0 auto;
+    max-width: var(--sds-space-grid-max-width);
+    padding: var(--sds-space-padding-large);
+
+    @media (--sds-base-breakpoint-tablet) {
+      flex-flow: row;
+    }
+  }
+
+  &__logo-link.sds-typography-link {
+    background-color: unset;
+    display: inline-flex;
+    text-decoration: none;
+  }
+}

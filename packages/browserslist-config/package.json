@@ -1,0 +1,18 @@
+{
+  "name": "@sikt/browserslist-config-sds",
+  "version": "1.0.1",
+  "license": "UNLICENSED",
+  "homepage": "https://designsystem.sikt.no/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://gitlab.sikt.no/designsystem/sds-komponentbibliotek.git"
+  },
+  "type": "commonjs",
+  "main": "index.js",
+  "files": [
+    "CHANGELOG.md",
+    "index.js",
+    "README.md"
+  ],
+  "scripts": {}
+}

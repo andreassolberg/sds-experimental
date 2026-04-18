@@ -1,0 +1,16 @@
+import { Markdown, Meta } from "@storybook/addon-docs/blocks";
+import Readme from "../README.md?raw";
+import faviconDarkSvg from "../Favicon-Dark.svg";
+import faviconLightSvg from "../Favicon-Light.svg";
+
+<Meta title="Components/Logo/Readme" />
+
+<Markdown>{Readme}</Markdown>
+
+#### Light
+
+<img src={faviconLightSvg} alt="Sikt Favicon Light SVG" />
+
+#### Dark
+
+<img src={faviconDarkSvg} alt="Sikt Favicon Dark SVG" />

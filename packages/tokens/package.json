@@ -1,0 +1,42 @@
+{
+  "name": "@sikt/sds-tokens",
+  "version": "6.2.0",
+  "license": "UNLICENSED",
+  "homepage": "https://designsystem.sikt.no/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://gitlab.sikt.no/designsystem/sds-komponentbibliotek.git"
+  },
+  "type": "commonjs",
+  "main": "dist/js/tokens.js",
+  "module": "dist/js/tokens.mjs",
+  "exports": {
+    ".": {
+      "style": "./dist/css/tokens.css",
+      "import": {
+        "types": "./dist/js/tokens.d.ts",
+        "default": "./dist/js/tokens.mjs"
+      },
+      "require": {
+        "types": "./dist/js/tokens.d.ts",
+        "default": "./dist/js/tokens.js"
+      }
+    },
+    "./dist/*": "./dist/*"
+  },
+  "types": "dist/js/tokens.d.ts",
+  "style": "dist/css/tokens.css",
+  "files": [
+    "CHANGELOG.md",
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "prebuild": "npm run build:tokens",
+    "build": "",
+    "build:tokens": "node bin/build.mjs"
+  },
+  "devDependencies": {
+    "style-dictionary": "^5.4.0"
+  }
+}

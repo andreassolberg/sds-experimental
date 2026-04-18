@@ -1,0 +1,105 @@
+{
+  "name": "@sikt/sds-komponentbibliotek",
+  "version": "1.0.0",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE.md",
+  "description": "Sikt component library",
+  "homepage": "https://designsystem.sikt.no/",
+  "bugs": {
+    "url": "https://sikt.atlassian.net/jira/software/c/projects/SDS/boards/1331"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://gitlab.sikt.no/designsystem/sds-komponentbibliotek.git"
+  },
+  "engines": {
+    "node": "24.14.1"
+  },
+  "packageManager": "npm@11.12.1",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "prebuild": "npm run clean:build && npm run prebuild --workspaces --if-present",
+    "build": "turbo run build --filter=./packages/*",
+    "build:astro": "npm run build --workspace=apps/astro",
+    "build:storybook": "npm run build --workspace=apps/storybook",
+    "clean": "run-p clean:*",
+    "clean:build": "rimraf --glob packages/*/{build,dist}",
+    "clean:astro": "rimraf apps/astro/dist",
+    "clean:storybook": "rimraf apps/storybook/storybook-static && rimraf apps/storybook/node_modules/.cache",
+    "dev": "run-p dev:astro dev:storybook",
+    "dev:astro": "npm run dev --workspace=apps/astro",
+    "dev:storybook": "npm run dev --workspace=apps/storybook",
+    "format": "prettier . --write --ignore-unknown",
+    "init": "turbo gen init-package",
+    "postinstall": "npm run prebuild --workspaces --if-present",
+    "lint": "run-p lint:*",
+    "lint:css": "stylelint \"**/*.{css,pcss}\" --ignore-path .gitignore",
+    "lint:ts": "eslint \"**/*.{ts,tsx}\"",
+    "prepare": "husky",
+    "release": "commit-and-tag-version",
+    "test": "npm run test:unit",
+    "test:unit": "jest",
+    "test:e2e": "playwright test"
+  },
+  "browserslist": [
+    "extends @sikt/browserslist-config-sds"
+  ],
+  "lint-staged": {
+    "**/*.{css,pcss}": "stylelint --fix",
+    "**/*.{ts,tsx}": "eslint --fix",
+    "**/*": "prettier --write --ignore-unknown"
+  },
+  "dependencies": {
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.11.1",
+    "@commitlint/cli": "^20.5.0",
+    "@commitlint/config-conventional": "^20.5.0",
+    "@eslint/compat": "^2.0.5",
+    "@figma/code-connect": "^1.4.3",
+    "@playwright/test": "^1.59.1",
+    "@testing-library/dom": "^10.4.1",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.2",
+    "@testing-library/user-event": "^14.6.1",
+    "@turbo/gen": "^2.9.6",
+    "@types/jest": "^30.0.0",
+    "@types/jest-axe": "^3.5.9",
+    "@types/node": "^24.12.2",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "autoprefixer": "^10.4.27",
+    "browserslist": "^4.28.2",
+    "browserslist-to-esbuild": "^2.1.1",
+    "clsx": "^2.1.1",
+    "commit-and-tag-version": "^12.7.1",
+    "esbuild-plugin-svgr": "^3.1.1",
+    "esbuild-postcss": "^0.0.4",
+    "eslint": "^9.39.4",
+    "husky": "^9.1.7",
+    "jest": "^30.3.0",
+    "jest-axe": "^10.0.0",
+    "jest-environment-jsdom": "^30.3.0",
+    "jest-esm-transformer": "^1.0.0",
+    "jest-junit": "^16.0.0",
+    "lint-staged": "^16.4.0",
+    "npm-run-all2": "^8.0.4",
+    "postcss": "^8.5.9",
+    "postcss-custom-media": "^12.0.1",
+    "postcss-import": "^16.1.1",
+    "postcss-nested": "^7.0.2",
+    "prettier": "^3.8.2",
+    "rimraf": "^6.1.3",
+    "stylelint": "^17.6.0",
+    "terser": "^5.46.1",
+    "ts-jest": "^29.4.9",
+    "tsup": "^8.5.1",
+    "turbo": "^2.9.6",
+    "typescript": "^5.9.3"
+  }
+}

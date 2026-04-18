@@ -1,0 +1,47 @@
+{
+  "typography": {
+    "editorial": {
+      "headline": {
+        "s": {
+          "fontsize": {
+            "$value": "{typography.fontsize.800}"
+          }
+        },
+        "m": {
+          "fontsize": {
+            "$value": "{typography.fontsize.900}"
+          }
+        },
+        "l": {
+          "fontsize": {
+            "$value": "{typography.fontsize.1100}"
+          }
+        },
+        "xl": {
+          "fontsize": {
+            "$value": "{typography.fontsize.1200}"
+          }
+        },
+        "xxl": {
+          "fontsize": {
+            "$value": "{typography.fontsize.1300}"
+          }
+        }
+      }
+    },
+    "application": {
+      "headline": {
+        "xl": {
+          "fontsize": {
+            "$value": "{typography.fontsize.900}"
+          }
+        },
+        "xxl": {
+          "fontsize": {
+            "$value": "{typography.fontsize.1100}"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "typography": {
+    "body": {
+      "s": {
+        "fontsize": {
+          "$value": "{typography.fontsize.200}"
+        },
+        "fontweight": {
+          "$value": "{typography.fontweight.regular}"
+        },
+        "lineheight": {
+          "$value": "{typography.lineheight.xl}"
+        }
+      },
+      "default": {
+        "fontsize": {
+          "$value": "{typography.fontsize.300}"
+        },
+        "fontweight": {
+          "$value": "{typography.fontweight.regular}"
+        },
+        "lineheight": {
+          "$value": "{typography.lineheight.l}"
+        }
+      },
+      "l": {
+        "fontsize": {
+          "$value": "{typography.fontsize.400}"
+        },
+        "fontweight": {
+          "$value": "{typography.fontweight.regular}"
+        },
+        "lineheight": {
+          "$value": "{typography.lineheight.m}"
+        }
+      },
+      "xl": {
+        "fontsize": {
+          "$value": "{typography.fontsize.500}"
+        },
+        "fontweight": {
+          "$value": "{typography.fontweight.regular}"
+        },
+        "lineheight": {
+          "$value": "{typography.lineheight.l}"
+        }
+      }
+    }
+  }
+}

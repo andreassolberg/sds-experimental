@@ -1,0 +1,7 @@
+coverage
+build
+dist
+apps/astro/.astro
+apps/storybook/storybook-static
+.cache
+turbo/generators/template
